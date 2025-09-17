@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Recruiter Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Recruiter Dashboard</h1>
+
+  <h2>Post a New Internship</h2>
+  <form id="internshipPostForm">
+    <label>Company:</label><input type="text" name="company" required><br>
+    <label>Title:</label><input type="text" name="title" required><br>
+    <label>Description:</label><textarea name="description" required></textarea><br>
+    <label>Required Skills (comma-separated):</label><input type="text" name="skills" required><br>
+    <button type="submit">Post Internship</button>
+  </form>
+
+  <h2>Ranked Candidates</h2>
+  <div id="rankedCandidates">
+    <!-- Candidate list will be populated by JS -->
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
